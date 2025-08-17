@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Шаблон главной страницы {{ tables }}</h1>
+    {{ object_list }}
+{% endblock %}
+{% load static %}
+    <img width="200" src="{% static 'img/stol_1.jpg'%}" alt="my_image">
